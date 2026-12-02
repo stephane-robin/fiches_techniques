@@ -88,6 +88,12 @@ eas build --platform android --profile production
 
 Récupérer ensuite le fichier APK à l'aide du lien fourni à la fin du build.
 
+A noter que la version ci-dessous avec **preview** est plus adaptée à un téléchargement direct à partir de la console, alors que la version avec **production** est plus adaptée à une publication release:
+
+```bash
+eas build --platform android --profile production
+```
+
 ## Créer une release sur github
 
 Sur github releases, choisir Draft a new release, donner un numéro de tag, renseigner le README.md relatif à la version, changer le numéro de version dans le projet, déposer le fichier APK puis publier la release.
