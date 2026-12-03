@@ -40,3 +40,23 @@ git pull origin main
 git add .
 git commit -m "mise à jour du dossier local en retard"
 ```
+
+## Lorsque le repository existe déjà et qu'on veut le lier à un dossier
+
+Si on utilise un nouvel ordinateur et qu'on veut associer un dossier de cet ordinateur au repository. NE PAS créer de dossier au nom du repository, celui-ci va se créer automatiquement lors du clonage. Il suffit de se rendre dans le dossier parent, là où l'on veut positionner notre projet, puis d'exécuter :
+
+```
+git clone adresse_repository_projet
+```
+
+où **adresse_repository_projet** représente l'adresse du repository qu'on peut copier sur github à partir du 
+bouton **Code**.
+
+Il est possible de vérifier l'état du dossier en exécutant :
+
+```
+cd projet
+git status
+```
+
+On peut ensuite se rendre dans le dossier du projet qui vient de se créer et mettre à jour le projet puis le repository normalement.
